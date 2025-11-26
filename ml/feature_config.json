@@ -1,0 +1,18 @@
+{
+  "features": [
+    "current_price",
+    "avg7",
+    "avg30",
+    "avg90",
+    "vol30",
+    "slope30",
+    "slope90",
+    "price_change_30",
+    "day_of_week",
+    "month",
+    "days_since_release",
+    "storage",
+    "condition_encoded",
+    "sold_count_avg30"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelVersion": "price-drop-xgb-20251126-174710",
+  "label_definition": {
+    "history_days": 365,
+    "future_days": 90,
+    "drop_pct": 0.03,
+    "description": "1 if future minimum price within next 90 days is at least 3% lower than current listing_price, else 0."
+  },
+  "features": [
+    "current_price",
+    "avg7",
+    "avg30",
+    "avg90",
+    "vol30",
+    "slope30",
+    "slope90",
+    "price_change_30",
+    "day_of_week",
+    "month",
+    "days_since_release",
+    "storage",
+    "condition_encoded",
+    "sold_count_avg30"
+  ],
+  "metrics": {
+    "roc_auc": 0.9062107088662477,
+    "precision": 0.9303187546330616,
+    "recall": 0.9522003034901366,
+    "f1": 0.941132358455193,
+    "accuracy": 0.892318244170096,
+    "n_train": 5832,
+    "n_val": 1458
+  },
+  "data_source": "/app/iphone_synthetic_prices.csv",
+  "training_time_utc": "2025-11-26T17:47:10.363714Z",
+  "train_date_range": {
+    "min": "2023-01-02T00:00:00",
+    "max": "2024-12-30T00:00:00"
+  }
+}
